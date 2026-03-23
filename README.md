@@ -1,50 +1,99 @@
-# Welcome to your Expo app 👋
+# 🚀 Expo React Native App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is a cross-platform mobile application built using **Expo (React Native)**. It supports Android, iOS, and Web with a single codebase and uses modern **file-based routing**.
 
-## Get started
+---
 
-1. Install dependencies
+## 📦 Tech Stack
 
-   ```bash
-   npm install
-   ```
+* React Native (Expo)
+* JavaScript / TypeScript
+* Expo Router (File-based navigation)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## ⚙️ Getting Started
 
-In the output, you'll find options to open the app in a
+### 1. Clone the repository
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 2. Install dependencies
 
-## Get a fresh project
+```bash
+npm install
+```
 
-When you're ready, run:
+### 3. Start the development server
+
+```bash
+npx expo start
+```
+
+---
+
+## 📱 Run the App
+
+After starting the server, you can open the app on:
+
+* Android Emulator
+* iOS Simulator
+* Physical device using **Expo Go**
+* Web browser
+
+---
+
+## 📁 Project Structure
+
+```
+app/
+ ├── (routes using file-based routing)
+ ├── index.js
+assets/
+ ├── images, fonts
+components/
+ ├── reusable UI components
+```
+
+---
+
+## 🔄 Reset Project
+
+To start with a fresh setup:
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+This will:
 
-## Learn more
+* Move current code to `app-example/`
+* Create a new clean `app/` directory
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 📚 Learn More
 
-## Join the community
+* Official Docs: [https://docs.expo.dev](https://docs.expo.dev)
+* Expo Router: [https://docs.expo.dev/router/introduction](https://docs.expo.dev/router/introduction)
+* Tutorials: [https://docs.expo.dev/tutorial/introduction](https://docs.expo.dev/tutorial/introduction)
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🤝 Contributing
+
+Feel free to fork this repo and submit pull requests.
+
+---
+
+## 📬 Contact
+
+**Anshu Kumar**
+
+* LinkedIn: [https://linkedin.com/in/anshukumar](https://linkedin.com/in/anshukumar)
+* GitHub: [https://github.com/anshukumar](https://github.com/anshukumar)
+
+---
