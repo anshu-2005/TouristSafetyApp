@@ -1,6 +1,6 @@
 # 🚀 Expo React Native App
 
-This is a cross-platform mobile application built using **Expo (React Native)**. It supports Android, iOS, and Web with a single codebase and uses modern **file-based routing**.
+This is a cross-platform mobile application built using **Expo (React Native)**. It supports Android, iOS, and Web with a single codebase and uses modern **file-based routing**
 
 ---
 
